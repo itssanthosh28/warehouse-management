@@ -1,0 +1,6 @@
+sku,weight,current_zone,shelf_level
+P1001,2.5,A1,LOW
+P1002,1.8,A2,MID
+P1003,12.0,A10,LOW
+P1004,18.5,A20,HIGH
+P1005,6.0,A15,MID

@@ -1,0 +1,7 @@
+warehouse_id,zone_id,x,y,shelf_type,capacity
+1,A01,0,0,LOW,150
+1,A02,10,0,MID,120
+1,A03,20,0,MID,120
+1,A10,90,0,LOW,130
+1,A15,140,0,MID,100
+1,A20,190,0,HIGH,100

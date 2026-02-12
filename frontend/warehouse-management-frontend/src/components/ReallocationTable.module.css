@@ -1,0 +1,74 @@
+.wrapper {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.controls {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.searchLabel {
+  font-size: 0.82rem;
+  color: #3f5f72;
+  font-weight: 600;
+}
+
+.searchInput {
+  width: min(100%, 360px);
+  border: 1px solid rgba(13, 57, 78, 0.2);
+  border-radius: 11px;
+  padding: 0.52rem 0.72rem;
+  background: #fff;
+  color: #112b3a;
+}
+
+.tableContainer {
+  overflow-x: auto;
+  border: 1px solid rgba(13, 57, 78, 0.12);
+  border-radius: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 0.62rem 0.7rem;
+  border-bottom: 1px solid rgba(13, 57, 78, 0.08);
+  font-size: 0.9rem;
+}
+
+.table th {
+  background: #f1f7fb;
+  color: #2a4d62;
+  font-weight: 700;
+}
+
+.sortButton {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-weight: inherit;
+  padding: 0;
+  cursor: pointer;
+}
+
+.sortIcon {
+  margin-left: 0.35rem;
+  font-size: 0.72rem;
+}
+
+.topPriorityRow {
+  background: linear-gradient(90deg, rgba(29, 137, 117, 0.1), rgba(255, 255, 255, 0));
+}
+
+.resultSummary {
+  margin: 0;
+  font-size: 0.82rem;
+  color: #4a6a7d;
+}

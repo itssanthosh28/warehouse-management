@@ -1,0 +1,107 @@
+.appShell {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding: 1rem;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(31, 121, 153, 0.2), transparent 40%),
+    radial-gradient(circle at 80% 12%, rgba(60, 159, 84, 0.15), transparent 34%),
+    linear-gradient(165deg, #eef4f8 0%, #f7f9fc 42%, #f4f7f0 100%);
+}
+
+.container {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 1rem;
+}
+
+.header {
+  padding: 1.4rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(7, 50, 71, 0.1);
+  box-shadow: 0 12px 35px rgba(7, 50, 71, 0.08);
+}
+
+.eyebrow {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1c6a83;
+  font-size: 0.73rem;
+}
+
+.title {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.35rem, 3.3vw, 2.1rem);
+  line-height: 1.15;
+}
+
+.subtitle {
+  margin: 0.55rem 0 0;
+  color: #355266;
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.85rem;
+}
+
+.panel,
+.stateCard {
+  border-radius: 18px;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(7, 50, 71, 0.12);
+  box-shadow: 0 10px 30px rgba(7, 50, 71, 0.08);
+}
+
+.panel h2,
+.stateCard h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+}
+
+.stateCard p {
+  margin: 0;
+  color: #456277;
+}
+
+.retryButton {
+  margin-top: 0.85rem;
+  border: 0;
+  border-radius: 12px;
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+  background: #0f7d73;
+  color: #fff;
+  cursor: pointer;
+}
+
+.retryButton:hover {
+  background: #0d6b63;
+}
+
+@media (min-width: 768px) {
+  .appShell {
+    padding: 1.5rem;
+  }
+
+  .container {
+    gap: 1.2rem;
+  }
+
+  .panel,
+  .stateCard {
+    padding: 1.2rem;
+  }
+}

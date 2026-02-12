@@ -1,0 +1,63 @@
+.wrapper {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.batchItem {
+  border: 1px solid rgba(13, 57, 78, 0.16);
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.summary {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.8rem;
+  cursor: pointer;
+  list-style: none;
+  background: linear-gradient(130deg, #eff6fb, #f8fbfd);
+  color: #20455a;
+  font-weight: 600;
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.tableContainer {
+  overflow-x: auto;
+  border-top: 1px solid rgba(13, 57, 78, 0.12);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 0.55rem 0.7rem;
+  font-size: 0.88rem;
+  border-bottom: 1px solid rgba(13, 57, 78, 0.08);
+}
+
+.table th {
+  background: #f8fbfd;
+  color: #2a4d62;
+}
+
+.empty {
+  margin: 0;
+  color: #5a7688;
+}
+
+@media (min-width: 768px) {
+  .summary {
+    grid-template-columns: 1fr auto auto;
+    align-items: center;
+    gap: 0.8rem;
+  }
+}
